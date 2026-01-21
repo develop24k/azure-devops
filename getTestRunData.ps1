@@ -1,16 +1,16 @@
 <#
 .SYNOPSIS
-    Brief description of what this script does.
+    This script fetches test run outcome data for all test cases under a test plan
 
 .DESCRIPTION
     Longer explanation of the script’s purpose, behavior, and any important
     implementation details that future maintainers should know.
 
-.PARAMETER <ParameterName>
-    Description of the parameter and how it is used.
+.PARAMETER <PlanID>
+    Test plan id for which data is needed.
 
 .EXAMPLE
-    PS> .\Script.ps1 -ParamA Value
+    PS> .\getTestRunData.ps1 45343
     Demonstrates a typical usage scenario.
 
 .NOTES
